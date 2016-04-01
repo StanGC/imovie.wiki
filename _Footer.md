@@ -1,1 +1,0 @@
-/Users/Stan/Desktop/螢幕快照 2016-04-01 下午7.25.55.png
